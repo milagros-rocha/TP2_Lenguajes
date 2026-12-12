@@ -1,7 +1,33 @@
-El trabajo consiste en leer un archivo CSV con datos de entrenamientos de campeones de un juego. Se procesa la información usando la librería estándar de python, y genera resultados relacionadas con la cantidad de entrenamientos y los días de la semana.  
-El programa principal está en el archivo "tp2_lenguajes.py". Al ejecutarlo,  se muestra en consola resultados como el día o los días con mayor cantidad de entrenamientos, el número de días transcurridos entre la primera y la última sesión, el campeón que más entrenó, etc.  
+# Análisis de entrenamientos con la librería estándar de Python
 
-Además, el programa crea automáticamente una carpeta llamada `salida`, en la cual se generan dos archivos: un archivo CSV con la cantidad total de entrenamientos por campeón y un archivo JSON que resume el total de registros y el detalle por cada día de la semana.  
+Trabajo práctico de la materia Lenguajes. El programa lee un archivo CSV con registros de entrenamientos de campeones de un juego y calcula estadísticas, sin usar librerías externas: solo `csv`, `json`, `datetime` y `collections`.
 
-Para ejecutar el trabajo se necesita correr el archivo tp2_lenguajes.py. Los resultados se muetsran por pantalla y se guardan en la carpeta salida.  
-La estructura final del repositorio incluye el script, el archivo de datos original (actividad_2.csv) y los archivos de salida generados.
+## Qué hace
+
+A partir de `actividad_2.csv` (fecha y hora, campeón, actividad y entrenador), el programa:
+
+- muestra por consola el día o los días de la semana con más entrenamientos,
+- calcula los días transcurridos entre la primera y la última sesión,
+- informa qué campeón entrenó más,
+- genera en la carpeta `salida/` dos archivos:
+  - `entrenamientos_por_campeon.csv`: cantidad total de entrenamientos por campeón,
+  - `resumen_entrenamientos.json`: total de registros y detalle por día de la semana.
+
+## Cómo ejecutarlo
+
+Requiere Python 3. No hay que instalar nada.
+
+```bash
+git clone https://github.com/milagros-rocha/TP2_Lenguajes.git
+cd TP2_Lenguajes/TP2_Lenguajes1
+python tp2_lenguajes.py
+```
+
+## Estructura
+
+```
+TP2_Lenguajes1/
+  tp2_lenguajes.py     Programa principal
+  actividad_2.csv      Datos de entrada
+  salida/              Archivos generados
+```
